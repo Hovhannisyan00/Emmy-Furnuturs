@@ -3655,8 +3655,8 @@ hr {
 .button-primary:hover,
 .button-primary:active {
 	color: #fff;
-	background-color: #50BECF;
-	border-color: #50BECF
+	background-color: #505050;
+	border-color: #505050
 }
 
 .button-primary.button-ujarak::before {
@@ -11024,7 +11024,7 @@ html [class*=section-].section-top-0 {
 }
 
 .bg-primary-2 {
-	background-color: #fdf8f1
+	background-color: #50becf61
 }
 
 .bg-primary-3 {
@@ -11787,7 +11787,7 @@ p.rights a:hover {
 
 .quote-about {
 	position: relative;
-	background: url(../images/farnitur.png) repeat;
+	background: url(../images/fone-farniture.jpg) repeat;
 	z-index: 999;
 	padding: 70px;
 }
