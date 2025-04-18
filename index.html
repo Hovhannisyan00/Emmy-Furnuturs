@@ -45,21 +45,25 @@
                   </div>
                 </div>
               </div>
-              <span class="separator pl-15 pr-15"> </span>
+              
+              <span class="separator pl-15 pr-15"></span>
+              
               <div class="single-dropdown">
-              <div class="dropdown show">
-                <span class="d-none d-sm-inline-block">Currency:</span>
-                <a class="btn btn-secondary dropdown-toggle" href="#" role="button" id="currencyDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                  <span id="selected-currency">USD $</span>
-                </a>
-                <!-- <span class="usd_change" id="price-currency">USD $</span> -->
-                <div class="dropdown-menu" aria-labelledby="currencyDropdown">
-                  <a class="dropdown-item" href="#" data-currency="RUB ₽" data-rate="95">RUB ₽</a>
-                  <a class="dropdown-item" href="#" data-currency="USD $" data-rate="1">USD $</a>
-                  <a class="dropdown-item" href="#" data-currency="EUR €" data-rate="0.92">EUR €</a>
+                <div class="dropdown show">
+                  <span class="d-none d-sm-inline-block">Currency:</span>
+                  <a class="btn btn-secondary dropdown-toggle" href="#" role="button" id="currencyDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    <span id="selected-currency">USD $</span>
+                  </a>
+                  <!-- Կարող ես բացել այս span-ը, եթե պետք է ուրիշ տեղ էլ ցուցադրվի -->
+                  <span class="usd_change" id="price-currency" style="display: none;">USD $</span>
+                  <div class="dropdown-menu" aria-labelledby="currencyDropdown">
+                    <a class="dropdown-item" href="#" data-currency="RUB ₽" data-rate="95">RUB ₽</a>
+                    <a class="dropdown-item" href="#" data-currency="USD $" data-rate="1">USD $</a>
+                    <a class="dropdown-item" href="#" data-currency="EUR €" data-rate="0.92">EUR €</a>
+                  </div>
                 </div>
               </div>
-            </div>
+              
               <div class="single-dropdown">
                 <div class="dropdown show"> <a class="btn btn-secondary dropdown-toggle" href="#" role="button" id="dropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> My Account </a>
                   <div class="dropdown-menu" aria-labelledby="dropdownMenuLink"> <a class="dropdown-item" href="#">Cart</a> <a class="dropdown-item" href="#">Checkout</a> <a class="dropdown-item" href="#">My Account</a> <a class="dropdown-item" href="#">Login</a> </div>
@@ -726,11 +730,11 @@
     </div>
   </section>
   <!-- Our Team-->
-  <section class="section section-md bg-default">
+  <!-- <section class="section section-md bg-default">
     <div class="container">
       <h2 class="text-transform-capitalize wow fadeScale">Our Team</h2>
-      <!-- Owl Carousel-->
-      <div class="owl-carousel owl-style-9" data-items="1" data-sm-items="2" data-md-items="3" data-lg-items="4" data-margin="30" data-dots="true" data-mouse-drag="false">
+       Owl Carousel-->
+      <!-- <div class="owl-carousel owl-style-9" data-items="1" data-sm-items="2" data-md-items="3" data-lg-items="4" data-margin="30" data-dots="true" data-mouse-drag="false">
         <article class="team-modern box-sm wow slideInUp"><a class="team-modern-figure" href="#"><img src="images/team/chef-1.jpg" alt=""/></a>
           <h4 class="team-modern-name"><a href="#">John Doe</a></h4>
           <p class="team-modern-text">Lorem Ipsum is simply dummy text of the printing and industry.</p>
@@ -773,7 +777,7 @@
         </article>
       </div>
     </div>
-  </section>
+  </section>  -->
   <!-- Section Clients-->
   <section class="section section-md bg-primary-2">
     <div class="container">

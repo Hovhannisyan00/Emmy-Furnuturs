@@ -3655,8 +3655,8 @@ hr {
 .button-primary:hover,
 .button-primary:active {
 	color: #fff;
-	background-color: #505050;
-	border-color: #505050
+	background-color: #626469  ;
+	border-color: #626469  
 }
 
 .button-primary.button-ujarak::before {
@@ -3677,12 +3677,12 @@ hr {
 .button-primary-2:hover,
 .button-primary-2:active {
 	color: #fff;
-	background-color: #626469;
-	border-color: #626469
+	background-color: #626469  ;
+	border-color: #626469  
 }
 
 .button-primary-2.button-ujarak::before {
-	background: #626469
+	background: #626469  
 }
 
 .button-primary-2.button-zakaria:after {
@@ -3699,12 +3699,12 @@ hr {
 .button-primary-3:hover,
 .button-primary-3:active {
 	color: #fff;
-	background-color: #707475;
-	border-color: #707475
+	background-color:#626469  ;
+	border-color:#626469  
 }
 
 .button-primary-3.button-ujarak::before {
-	background: #707475
+	background:#626469  
 }
 
 .button-primary-3.button-zakaria:after {
@@ -3735,14 +3735,14 @@ hr {
 
 .button-secondary-2,
 .button-secondary-2:focus {
-	color: #505050;
+	color: #626469  ;
 	background-color: #50BECF;
 	border-color: #50BECF
 }
 
 .button-secondary-2:hover,
 .button-secondary-2:active {
-	color: #505050;
+	color: #626469  ;
 	background-color: #fe7d68;
 	border-color: #fe7d68
 }
@@ -3820,8 +3820,8 @@ hr {
 .button-gray-14,
 .button-gray-14:focus {
 	color: #fff;
-	background-color: #626469;
-	border-color: #626469
+	background-color: #626469  ;
+	border-color: #626469  
 }
 
 .button-gray-14:hover,
@@ -3847,7 +3847,7 @@ hr {
 }
 
 .button-gray-14.button-zakaria:after {
-	background: #626469
+	background: #626469  
 }
 
 .button-default-outline,
@@ -15163,7 +15163,7 @@ html.ch-navbar-fixed-linked .page {
 	align-items: center;
 	border-radius: 30px;
 	color: inherit;
-	background: #626469
+	background: #626469  
 }
 
 .ch-navbar-corporate.ch-navbar-static .ch-navbar-search-toggle span {
@@ -15202,7 +15202,7 @@ html.ch-navbar-fixed-linked .page {
 	border-width: 1px;
 	border-radius: 30px;
 	border-color: transparent;
-	background: #626469
+	background: #626469  
 }
 
 .ch-navbar-corporate.ch-navbar-static .ch-search .form-label {
@@ -15500,7 +15500,7 @@ html.ch-navbar-fixed-linked .page {
 	font-weight: 600;
 	letter-spacing: .05em;
 	font-family: fl-bigmug-line;
-	color: #50becf59;
+	color: #626469 ;
 	transition: all .2s ease;
 	transform: translate3d(0, -50%, 0);
 	will-change: transform;

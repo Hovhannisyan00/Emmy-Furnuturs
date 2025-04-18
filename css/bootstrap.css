@@ -4398,7 +4398,7 @@ transform:translate3d(0, 0, 0)
 	flex-direction: row!important
 }
 .flex-column {
-	flex-direction: column!important
+	/* flex-direction: column!important */
 }
 .flex-row-reverse {
 	flex-direction: row-reverse!important
